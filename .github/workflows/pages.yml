@@ -18,9 +18,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: |
+          mkdir -p _site/.well-known
+          cp .well-known/assetlinks.json _site/.well-known/assetlinks.json
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
-          path: "."
+          path: "_site"
+          include-hidden-files: true
       - id: deployment
         uses: actions/deploy-pages@v4
