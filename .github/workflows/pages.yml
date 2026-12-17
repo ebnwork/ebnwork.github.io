@@ -27,7 +27,7 @@ jobs:
               "namespace": "android_app",
               "package_name": "io.github.ebnwork.twa",
               "sha256_cert_fingerprints": [
-                "DC:9F:57:E7:6C:88:FC:C3:CF:A9:F2:5E:AE:7B:6F:38:CC:1B:65:6A:40:15:C7:A3:06:83:E5:FD:99:EB:5C:AD"
+                "0E:D3:F9:51:DC:01:5C:F0:5F:E0:F3:9B:77:98:85:55:23:5E:4E:CC:2F:7B:2E:1C:A2:23:2B:71:99:08:C3:DE"
               ]
             }
           }]
@@ -40,3 +40,4 @@ jobs:
           retention-days: 1
       - id: deployment
         uses: actions/deploy-pages@v4
+
